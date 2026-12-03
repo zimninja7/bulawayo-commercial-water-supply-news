@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zimninja7.github.io/bulawayo-commercial-water-supply-news/sitemap.xml
